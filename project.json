@@ -1,0 +1,28 @@
+{
+  "overview": "FurnishMe is a premium luxury furniture eCommerce platform built with React and TypeScript. It features 71 products across 10 categories, a rich shopping experience with cart and wishlist, live product search, and a beautiful dark-accented design inspired by premium furniture brands. No backend or blockchain required — runs entirely in the browser.",
+  "features": [
+    "71 furniture products across 10 categories and subcategories",
+    "Live product search with instant results",
+    "Cart and wishlist with localStorage persistence",
+    "Shop page with category filters, price range, and sorting",
+    "Product detail pages with related products",
+    "Homepage with hero banner, New Arrivals and Collections sections",
+    "Smooth anchor scrolling for New Arrivals and Collections",
+    "Responsive design with mobile hamburger menu",
+    "Mock login/logout with session persistence",
+    "Premium dark theme with gold accents and Playfair Display typography"
+  ],
+  "category": "ecommerce",
+  "tags": [
+    "furniture",
+    "ecommerce",
+    "react",
+    "typescript",
+    "tailwind",
+    "luxury",
+    "shopping",
+    "cart",
+    "wishlist"
+  ],
+  "last_updated": "2026-04-09T11:36:34.404Z"
+}
